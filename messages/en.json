@@ -5,7 +5,42 @@
     "hero_desc": "We believe every child has the right to live their childhood fully… learning, developing, and moving confidently toward a better future.",
     "cta_contact": "Contact Us Now",
     "cta_donate": "Donate to Support Our Children",
+    "cta_donate_short": "Donate Now",
+    "services_label": "Our Services",
     "services_title": "Our Integrated Services",
+    "read_more": "Read More",
+    "about_title": "About Us",
+    "about_mission": "Our mission is not just therapy sessions, but making a real difference in the lives of our children. The treatment journey requires patience, but its results are worth every effort. At the center, we walk with mothers step by step, listening, reassuring, and setting a clear treatment plan.",
+    "about_beneficiaries": "We provide sessions completely free for orphans and at nominal prices for low-income cases.",
+    "evaluation_title": "You are Not Alone",
+    "evaluation_message": "We know the pressure is great and the thinking never stops, but your pursuit of treating your child is the greatest proof that you are a strong mother.",
+    "evaluation_warning_title": "Signs that Need Your Attention",
+    "evaluation_warning_desc": "Early intervention saves a long time of worry. There may be a delay in growth or communication that appears in small details such as:",
+    "evaluation_signs": [
+      "Child playing alone for long periods.",
+      "Lack of pointing or eye contact.",
+      "Repeating the same activity without variety, and limited response to social interaction."
+    ],
+    "donations_title": "Join in Creating Hope",
+    "donations_management": "Insan Center operates under the management of the 'Abu Shaaban Mosque Zakat Committee', which is responsible for receiving donations and directing them to eligible cases with accuracy, honesty, and transparency.",
+    "donations_destination": "Your donation is not just a number, but a chance at life. it is directed toward supporting therapy sessions, providing medical devices (like hearing aids), and rehabilitation programs for orphans and low-income families.",
+    "donations_cta": "Send the word 'Insan' in a message, and contribute to a child taking their first step or speaking their first word.",
+    "contact_title": "Contact Us",
+    "contact_phone": "01149856284",
+    "donation_phone": "01140401858",
+    "address": "Mansorya - Nazaz St. - Above Al-Khulafa Mosque",
+    "facebook_url": "https://www.facebook.com/profile.php?id=61584849359852",
+    "footer_copy": "All rights reserved to Insan Center for Rehabilitation © 2026",
+    "tips_title": "Quick Tips for Mothers at Home",
+    "tips_desc": "Talk constantly with your child, read daily stories, and name objects clearly to help increase their vocabulary and develop communication skills.",
+    "management_label": "How are donations managed?",
+    "destination_label": "Where does your donation go?",
+    "how_to_donate": "How to Donate",
+    "donation_phone_label": "Donations Contact Number",
+    "quick_links": "Quick Links",
+    "link_home": "Home",
+    "support_hours": "Working Hours",
+    "hours_desc": "We are available throughout the week to receive your cases and provide necessary support.",
     "services": [
       {
         "title": "Physical Therapy",
@@ -14,7 +49,7 @@
       },
       {
         "title": "Speech Therapy",
-        "desc": "Advanced programs to treat speech and language disorders.",
+        "desc": "Advanced programs to treat speech and language disorders and delayed speech.",
         "icon": "fa-solid fa-comment-medical"
       },
       {
@@ -24,7 +59,7 @@
       },
       {
         "title": "Skill Development",
-        "desc": "Specialized educational support for children with learning difficulties.",
+        "desc": "Specialized educational support for children with learning difficulties and skill development.",
         "icon": "fa-solid fa-lightbulb"
       },
       {

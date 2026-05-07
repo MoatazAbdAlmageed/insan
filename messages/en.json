@@ -1,0 +1,42 @@
+{
+  "Namespace": {
+    "title": "Insan Center for Special Needs",
+    "slogan": "Together we create hope 💙",
+    "hero_desc": "We believe every child has the right to live their childhood fully… learning, developing, and moving confidently toward a better future.",
+    "cta_contact": "Contact Us Now",
+    "cta_donate": "Donate to Support Our Children",
+    "services_title": "Our Integrated Services",
+    "services": [
+      {
+        "title": "Physical Therapy",
+        "desc": "Specialized motor rehabilitation for children to enhance strength and balance.",
+        "icon": "fa-solid fa-physician-assistant"
+      },
+      {
+        "title": "Speech Therapy",
+        "desc": "Advanced programs to treat speech and language disorders.",
+        "icon": "fa-solid fa-comment-medical"
+      },
+      {
+        "title": "Sensory Integration",
+        "desc": "Specialized sessions to develop sensory and behavioral responses.",
+        "icon": "fa-solid fa-brain"
+      },
+      {
+        "title": "Skill Development",
+        "desc": "Specialized educational support for children with learning difficulties.",
+        "icon": "fa-solid fa-lightbulb"
+      },
+      {
+        "title": "Hearing & Vision Unit",
+        "desc": "Optics and audiology unit for hearing and vision issues.",
+        "icon": "fa-solid fa-eye"
+      },
+      {
+        "title": "ADHD Treatment",
+        "desc": "Treatment for attention deficit hyperactivity disorder and early intervention.",
+        "icon": "fa-solid fa-child-reaching"
+      }
+    ]
+  }
+}
